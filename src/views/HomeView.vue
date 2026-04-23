@@ -1,7 +1,5 @@
 <script setup>
 import { ref } from 'vue'
-
-// Valores serão preenchidos via API futuramente
 const funcionarios = ref(null)
 const residentes = ref(null)
 </script>
@@ -18,7 +16,6 @@ const residentes = ref(null)
               rotina de cuidados.
             </p>
           </div>
-
           <div class="stats-row">
             <div class="stat-card">
               <span class="stat-label">Quantidade de<br />Funcionários</span>
@@ -30,7 +27,6 @@ const residentes = ref(null)
             </div>
           </div>
         </div>
-
         <div class="hero-right">
           <img src="@/assets/images/idoso4k.png" alt="Casal de idosos" class="hero-image" />
         </div>
@@ -40,17 +36,26 @@ const residentes = ref(null)
 </template>
 
 <style scoped>
-/* ── HERO ─────────────────────────────────────────────── */
+.home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
 .hero {
+  flex: 1;
   position: relative;
   background-image: url('@/assets/images/background.png');
   background-size: cover;
   background-position: top center;
   background-repeat: no-repeat;
   overflow: hidden;
+  display: flex;
+  flex-direction: column;
 }
 
 .hero-content {
+  flex: 1;
   position: relative;
   z-index: 1;
   display: flex;
@@ -60,7 +65,6 @@ const residentes = ref(null)
   gap: 40px;
 }
 
-/* ── ESQUERDA ─────────────────────────────────────────── */
 .hero-left {
   flex: 1;
   display: flex;
@@ -74,6 +78,7 @@ const residentes = ref(null)
   outline: 3px solid #ffffff;
   outline-offset: 5px;
 }
+
 .welcome-box p {
   margin: 0;
   color: #2e5d2e;
@@ -117,7 +122,6 @@ const residentes = ref(null)
   line-height: 1;
 }
 
-/* ── DIREITA ─────────────────────────────────────────── */
 .hero-right {
   flex-shrink: 0;
   display: flex;
